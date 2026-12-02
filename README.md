@@ -1,12 +1,6 @@
 <div align="center">
 
-# Joshua Cartu
-
-**Ferrari racing driver. Independent AI infrastructure researcher.**
-
-*Local inference economics, refusal-reduced checkpoints, and evidence-first evaluation.*
-
----
+<img src="assets/brand/jcartu-header.png" alt="Joshua Cartu — independent AI infrastructure researcher" width="100%">
 
 </div>
 
