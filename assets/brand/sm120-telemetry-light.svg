@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="154" viewBox="0 0 1280 154" role="img" aria-labelledby="title desc">
+<title id="title">Local inference research</title>
+<desc id="desc">HyperFlare and b12x SM120 kernels, WARMIND DUO LLMs, Flare v0.7.4 diffusion, quantization and evaluation.</desc>
+<defs>
+  <linearGradient id="carbon" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2F4F7"/></linearGradient>
+  <linearGradient id="rosso"><stop stop-color="#DC0000"/><stop offset="1" stop-color="#E11D48"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="1279" height="153" rx="10" fill="url(#carbon)" stroke="#CED2D8"/>
+<path d="M320 24v106M640 24v106M960 24v106" stroke="#CED2D8"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+<g transform="translate(32 0)">
+  <path fill="url(#rosso)" d="M0 43l7-17h14l-7 17zM18 43l7-17h5l-7 17z"/>
+  <text x="39" y="42" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="20" letter-spacing="1" font-weight="bold" fill="#C31523">01</text>
+  <path d="M82 42v-12M87 42v-5M92 42v-5M97 42v-5M102 42v-5M107 42v-12M112 42v-5M117 42v-5M122 42v-5M127 42v-5M132 42v-12M137 42v-5M142 42v-5M147 42v-5M152 42v-5M157 42v-12M162 42v-5M167 42v-5M172 42v-5M177 42v-5M182 42v-12M187 42v-5M192 42v-5M197 42v-5M202 42v-5M207 42v-12M212 42v-5M217 42v-5M222 42v-5M227 42v-5M232 42v-12M237 42v-5M242 42v-5M247 42v-5M252 42v-5M257 42v-12" stroke="#969EAB" stroke-width="1.35"/>
+  <path d="M107 42v-16" stroke="#8D6D36" stroke-width="3"/>
+  <text x="-1" y="86" fill="#11151D" font-size="28" font-weight="bold" letter-spacing="-.65">HyperFlare &amp; b12x</text>
+  <text y="121" fill="#414D5F" font-size="23">SM120 kernels</text>
+</g>
+<g transform="translate(352 0)">
+  <path fill="url(#rosso)" d="M0 43l7-17h14l-7 17zM18 43l7-17h5l-7 17z"/>
+  <text x="39" y="42" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="20" letter-spacing="1" font-weight="bold" fill="#C31523">02</text>
+  <path d="M82 42v-12M87 42v-5M92 42v-5M97 42v-5M102 42v-5M107 42v-12M112 42v-5M117 42v-5M122 42v-5M127 42v-5M132 42v-12M137 42v-5M142 42v-5M147 42v-5M152 42v-5M157 42v-12M162 42v-5M167 42v-5M172 42v-5M177 42v-5M182 42v-12M187 42v-5M192 42v-5M197 42v-5M202 42v-5M207 42v-12M212 42v-5M217 42v-5M222 42v-5M227 42v-5M232 42v-12M237 42v-5M242 42v-5M247 42v-5M252 42v-5M257 42v-12" stroke="#969EAB" stroke-width="1.35"/>
+  <path d="M157 42v-16" stroke="#8D6D36" stroke-width="3"/>
+  <text x="-1" y="86" fill="#11151D" font-size="28" font-weight="bold" letter-spacing="-.65">WARMIND DUO</text>
+  <text y="121" fill="#414D5F" font-size="23">LLM steering</text>
+</g>
+<g transform="translate(672 0)">
+  <path fill="url(#rosso)" d="M0 43l7-17h14l-7 17zM18 43l7-17h5l-7 17z"/>
+  <text x="39" y="42" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="20" letter-spacing="1" font-weight="bold" fill="#C31523">03</text>
+  <path d="M82 42v-12M87 42v-5M92 42v-5M97 42v-5M102 42v-5M107 42v-12M112 42v-5M117 42v-5M122 42v-5M127 42v-5M132 42v-12M137 42v-5M142 42v-5M147 42v-5M152 42v-5M157 42v-12M162 42v-5M167 42v-5M172 42v-5M177 42v-5M182 42v-12M187 42v-5M192 42v-5M197 42v-5M202 42v-5M207 42v-12M212 42v-5M217 42v-5M222 42v-5M227 42v-5M232 42v-12M237 42v-5M242 42v-5M247 42v-5M252 42v-5M257 42v-12" stroke="#969EAB" stroke-width="1.35"/>
+  <path d="M207 42v-16" stroke="#8D6D36" stroke-width="3"/>
+  <text x="-1" y="86" fill="#11151D" font-size="28" font-weight="bold" letter-spacing="-.65">Flare v0.7.4</text>
+  <text y="121" fill="#414D5F" font-size="23">Native diffusion</text>
+</g>
+<g transform="translate(992 0)">
+  <path fill="url(#rosso)" d="M0 43l7-17h14l-7 17zM18 43l7-17h5l-7 17z"/>
+  <text x="39" y="42" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="20" letter-spacing="1" font-weight="bold" fill="#C31523">04</text>
+  <path d="M82 42v-12M87 42v-5M92 42v-5M97 42v-5M102 42v-5M107 42v-12M112 42v-5M117 42v-5M122 42v-5M127 42v-5M132 42v-12M137 42v-5M142 42v-5M147 42v-5M152 42v-5M157 42v-12M162 42v-5M167 42v-5M172 42v-5M177 42v-5M182 42v-12M187 42v-5M192 42v-5M197 42v-5M202 42v-5M207 42v-12M212 42v-5M217 42v-5M222 42v-5M227 42v-5M232 42v-12M237 42v-5M242 42v-5M247 42v-5M252 42v-5M257 42v-12" stroke="#969EAB" stroke-width="1.35"/>
+  <path d="M257 42v-16" stroke="#8D6D36" stroke-width="3"/>
+  <text x="-1" y="86" fill="#11151D" font-size="28" font-weight="bold" letter-spacing="-.65">Quantization</text>
+  <text y="121" fill="#414D5F" font-size="23">&amp; evaluation</text>
+</g>
+</g>
+</svg>

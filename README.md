@@ -2,6 +2,21 @@
 
 <img src="assets/brand/jcartu-header.png" alt="Joshua Cartu, independent AI infrastructure researcher" width="100%">
 
+<p>
+  <a href="https://huggingface.co/jcartu"><img src="assets/brand/link-hf.svg" alt="Hugging Face"></a>
+  <a href="https://github.com/jcartu?tab=repositories"><img src="assets/brand/link-github.svg" alt="GitHub repositories"></a>
+  <a href="https://twitter.com/joshcartu"><img src="assets/brand/link-x.svg" alt="Twitter / X"></a>
+  <a href="https://github.com/sponsors/jcartu"><img src="assets/brand/link-sponsors.svg" alt="GitHub Sponsors"></a>
+</p>
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/brand/sm120-telemetry-mobile-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/brand/sm120-telemetry-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/sm120-telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/sm120-telemetry-light.svg">
+  <img src="assets/brand/sm120-telemetry-light.svg" width="100%" alt="HyperFlare and b12x SM120 kernels, WARMIND DUO LLMs, Flare v0.7.4 diffusion, quantization and evaluation">
+</picture>
+
 </div>
 
 ## Latest projects
@@ -9,16 +24,42 @@
 The work I'm actually shipping right now, newest first. Everything below is public and
 reproducible, including the results that failed.
 
+### HyperFlare & FlashInfer SM120 Kernels
+**December 2026 · Upstream work on Blackwell**
+
+I measure a kernel on its own, then check what changes for the person waiting on a request.
+
+- **Attention.** On RTX PRO 6000 Blackwell, bidirectional diffusion SageAttention2++ ran `2.08x-2.48x` as fast as PyTorch SDPA, up to `355 TFLOPS`. My other `b12x` CuTe-DSL work covers fused RMSNorm, LayerNorm, AdaLN and GroupNorm with NVFP4/MXFP8/MXFP6 quantization, 3D axial RoPE with QK-Norm, SwiGLU/GELU/SiLU with FP8/FP6, and subspace steering.
+- **Serving.** Under mixed-cost prefix pressure, the cost-aware `SELENE-GDSF-CLOCK` KV offload policy improved served time to first token by `5.82x-5.94x`. I also added per-request timings and sampling clamp telemetry.
+- **Diffusion.** Opting into `--quantization mxfp8` gave a `1.20x-1.23x` step speedup on Z-Image-Turbo and Qwen-Image-2.1-Turbo. That's step time, not end-to-end latency.
+
+[HyperFlare](https://github.com/NVIDIA/hyperflare-inference) · [FlashInfer](https://github.com/local-inference-lab/flashinfer) · [Model recipes](https://github.com/local-inference-lab/hyperflare-recipes) · [Diffusion recipes](https://github.com/local-inference-lab/hyperflare-diffusion-recipes)<br>
+My pull requests: [runtime](https://github.com/NVIDIA/hyperflare-inference/pulls?q=is%3Apr+author%3Ajcartu) · [kernels](https://github.com/local-inference-lab/flashinfer/pulls?q=is%3Apr+author%3Ajcartu) · [models](https://github.com/local-inference-lab/hyperflare-recipes/pulls?q=is%3Apr+author%3Ajcartu) · [diffusion](https://github.com/local-inference-lab/hyperflare-diffusion-recipes/pulls?q=is%3Apr+author%3Ajcartu)
+
+### Flare v0.7.4 Native Diffusion & WARMIND DUO Cores
+**December 2026 · Six signed cores for Blackwell SM120 (`gb202`)**
+
+For a baseline, use Stock. For a paired comparison, keep the prompt and seed fixed and change `steering_scale` on the same resident DUO core: `0.0` for stock, `1.0` for WARMIND.
+
+| Model | Stock | WARMIND DUO |
+| :--- | :--- | :--- |
+| Z-Image-Turbo | [Samples](https://huggingface.co/jcartu/Z-Image-Turbo-FLARE-gb202) | [Compare the pair](https://huggingface.co/jcartu/WARMIND-Z-Image-Turbo-DUO-FLARE-gb202) |
+| FLUX.1-schnell | [Samples](https://huggingface.co/jcartu/FLUX.1-schnell-FLARE-gb202) | [Compare the pair](https://huggingface.co/jcartu/WARMIND-FLUX.1-schnell-DUO-FLARE-gb202) |
+| Qwen-Image-2.1-Turbo | [Samples](https://huggingface.co/jcartu/Qwen-Image-2.1-Turbo-FLARE-gb202) | [Compare the pair](https://huggingface.co/jcartu/WARMIND-Qwen-Image-2.1-Turbo-DUO-FLARE-gb202) |
+
 ### [WARMIND](https://github.com/jcartu/WARMIND)
 **December 2026 · Local inference and model engineering**
 
 Refusal-reduced local checkpoints with compiled Flare SM120 cores and per-request DUO
 steering: one resident base model serves stock and WARMIND output without loading a
-second checkpoint. Includes **WARMIND 1.3 DUO** (DeepSeek-V4.1-Flash 1017 `16K`-chunk CSF `C=64`),
-**Qwen3.8 DUO** (Qwen3.8-Flash-Next post-`hyperflare-recipes#155` prefill + `GKV1` GPU KV compression),
-and Inkling-2-Mini, with epistemic-abstention and capability deltas published per model card
-(refusals `91/100 -> 1/100` on DeepSeek, `90/100 -> 0/100` on Qwen3.8). Ships the
-`warmind-gateway` sidecar, Compose recipes, and verification tooling.
+second checkpoint. I publish epistemic-abstention and capability deltas with each model, alongside the refusal counts.
+
+- [**WARMIND Qwen4-35B-A3B DUO**](https://huggingface.co/jcartu/WARMIND-Qwen4-35B-A3B-DUO-FLARE-gb202): TP1 and TP2 builds, plus the [standalone steering sidecar](https://huggingface.co/jcartu/WARMIND-Qwen4-35B-A3B-Steering-Sidecar). I kept v2 as the default on TP1 because the smaller v3 build was slower on several decode tests.
+- [**WARMIND 1.3 DUO**](https://huggingface.co/jcartu/WARMIND-1017-DUO-FLARE-gb202): DeepSeek-V4.1-Flash 1017 `16K`-chunk CSF `C=64`, refusals `91/100 -> 1/100`.
+- [**Qwen3.8 DUO**](https://huggingface.co/jcartu/WARMIND-Qwen3.8-Flash-Next-DUO-FLARE-gb202): Qwen3.8-Flash-Next post-`hyperflare-recipes#155` prefill + `GKV1` GPU KV compression, refusals `90/100 -> 0/100`.
+- **Inkling-2-Mini**: [stock](https://huggingface.co/jcartu/Inkling-2-Mini-FLARE-gb202) and [WARMIND](https://huggingface.co/jcartu/Inkling-2-Mini-WARMIND-FLARE-gb202) as separate cores.
+
+The repo includes the `warmind-gateway` sidecar, Compose recipes, and verification tooling.
 Weights on [Hugging Face](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3);
 [14+ merged PRs in NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference/pulls?q=is%3Apr+author%3Ajcartu+is%3Amerged),
 including [`#505`](https://github.com/NVIDIA/hyperflare-inference/pull/505) (`core_parameters` runtime steering).
