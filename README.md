@@ -9,8 +9,6 @@
   <a href="https://github.com/sponsors/jcartu"><img src="assets/brand/link-sponsors.svg" alt="GitHub Sponsors"></a>
 </p>
 
-<img src="assets/brand/sm120-pitwall-overview.png" width="100%" alt="SM120 Production Inference & Kernel Architecture: WARMIND-1017 1.4 DUO CSF, upstream HyperFlare and FlashInfer b12x kernels, Flare v0.7.4 native diffusion, and evaluation suite">
-
 </div>
 
 ## Latest projects
