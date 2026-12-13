@@ -5,8 +5,6 @@
 <p>
   <a href="https://huggingface.co/jcartu"><img src="assets/brand/link-hf.svg" alt="Hugging Face"></a>
   <a href="https://github.com/jcartu?tab=repositories"><img src="assets/brand/link-github.svg" alt="GitHub repositories"></a>
-  <a href="https://twitter.com/joshcartu"><img src="assets/brand/link-x.svg" alt="Twitter / X"></a>
-  <a href="https://github.com/sponsors/jcartu"><img src="assets/brand/link-sponsors.svg" alt="GitHub Sponsors"></a>
 </p>
 
 </div>
@@ -122,10 +120,5 @@ on a four-GPU Blackwell workstation.
 - **Measure, then claim.** Preserve raw results and distinguish observations from explanations.
 - **Make comparisons reproducible.** Record model, runtime, configuration and hardware.
 - **Keep failures visible.** A completed experiment is not automatically a production recommendation.
-
-## Contact
-
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white&style=flat-square)](https://twitter.com/joshcartu)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=white&style=flat-square)](https://github.com/sponsors/jcartu)
 
 <sub>The Ferrari part is real. I race the 488 Challenge Evo. The AI part is also real. I just like the juxtaposition.</sub>
