@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100" height="34" viewBox="0 0 100 34" role="img" aria-label="Twitter">
-<rect x=".5" y=".5" width="99" height="33" rx="16.5" fill="#15181D" stroke="#383D45"/>
-<g transform="translate(13 7)" fill="none" color="#DBDFE6" stroke="#DBDFE6" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 2h5.8L11 7.7 16 2h2L12 9l7 9h-5.8L8.6 12 3.4 18H1.2l6.4-7.3ZM4 3.5l10 13h2L6 3.5Z"/></g>
-<text x="39" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F6F5F1">Twitter</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="34" viewBox="0 0 152 34" role="img" aria-label="@JOSHCARTU">
+  <rect x="1" y="1" width="150" height="32" rx="7" fill="#121722" stroke="#06B6D4" stroke-width="1.4"/>
+  <rect x="10" y="13" width="6" height="8" rx="1.5" fill="#06B6D4"/>
+  <text x="82" y="21.5" text-anchor="middle" fill="#F8FAFC" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.9">@JOSHCARTU</text>
 </svg>

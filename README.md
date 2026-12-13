@@ -9,13 +9,7 @@
   <a href="https://github.com/sponsors/jcartu"><img src="assets/brand/link-sponsors.svg" alt="GitHub Sponsors"></a>
 </p>
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/brand/sm120-telemetry-mobile-dark.svg">
-  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/brand/sm120-telemetry-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/sm120-telemetry-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/brand/sm120-telemetry-light.svg">
-  <img src="assets/brand/sm120-telemetry-light.svg" width="100%" alt="HyperFlare and b12x SM120 kernels, WARMIND DUO LLMs, Flare v0.7.4 diffusion, quantization and evaluation">
-</picture>
+<img src="assets/brand/sm120-pitwall-overview.png" width="100%" alt="SM120 Production Inference & Kernel Architecture: WARMIND-1017 1.4 DUO CSF, upstream HyperFlare and FlashInfer b12x kernels, Flare v0.7.4 native diffusion, and evaluation suite">
 
 </div>
 
@@ -55,7 +49,7 @@ steering: one resident base model serves stock and WARMIND output without loadin
 second checkpoint. I publish epistemic-abstention and capability deltas with each model, alongside the refusal counts.
 
 - [**WARMIND Qwen4-35B-A3B DUO**](https://huggingface.co/jcartu/WARMIND-Qwen4-35B-A3B-DUO-FLARE-gb202): TP1 and TP2 builds, plus the [standalone steering sidecar](https://huggingface.co/jcartu/WARMIND-Qwen4-35B-A3B-Steering-Sidecar). I kept v2 as the default on TP1 because the smaller v3 build was slower on several decode tests.
-- [**WARMIND 1.3 DUO**](https://huggingface.co/jcartu/WARMIND-1017-DUO-FLARE-gb202): DeepSeek-V4.1-Flash 1017 `16K`-chunk CSF `C=64`, refusals `91/100 -> 1/100`.
+- [**WARMIND-1017 1.4 DUO CSF ("Duo Squared")**](https://huggingface.co/jcartu/WARMIND-1017-DUO-FLARE-gb202): Unified `TP=4 + TP=3` `LCM=12` signed core (`482 GiB`, DeepSeek-V4.1-Flash 1017), `80.1K tok/s` 128K prefill (`+23.2%` @ 32K), `21.51M` KV capacity (`TP=4`), `16/16` signed DUO gates PASS (`90 -> 0/100` refusals), verified on [`lil-bench` TP=4 (`EKw9SIZEw5VP`)](https://docker.local-inference-lab.ai/bench/runs/EKw9SIZEw5VP) and [`lil-bench` TP=3 (`fu1dD-CmMsmB`)](https://docker.local-inference-lab.ai/bench/runs/fu1dD-CmMsmB).
 - [**Qwen3.8 DUO**](https://huggingface.co/jcartu/WARMIND-Qwen3.8-Flash-Next-DUO-FLARE-gb202): Qwen3.8-Flash-Next post-`hyperflare-recipes#155` prefill + `GKV1` GPU KV compression, refusals `90/100 -> 0/100`.
 - **Inkling-2-Mini**: [stock](https://huggingface.co/jcartu/Inkling-2-Mini-FLARE-gb202) and [WARMIND](https://huggingface.co/jcartu/Inkling-2-Mini-WARMIND-FLARE-gb202) as separate cores.
 
