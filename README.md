@@ -2,40 +2,40 @@
 
 <img src="assets/brand/jcartu-header.png" alt="Joshua Cartu, Ferrari Racing Driver and AI Researcher" width="100%">
 
-<p>
-  <a href="https://huggingface.co/jcartu"><img src="assets/brand/link-hf.svg" alt="Hugging Face"></a>
-  <a href="https://github.com/jcartu?tab=repositories"><img src="assets/brand/link-github.svg" alt="GitHub repositories"></a>
-</p>
+<a href="https://huggingface.co/jcartu"><img src="assets/brand/link-hf.svg" alt="Hugging Face: jcartu"></a>
+<a href="https://github.com/jcartu?tab=repositories"><img src="assets/brand/link-github.svg" alt="GitHub: jcartu repositories"></a>
 
 </div>
 
-Independent AI systems researcher working on local multi-GPU inference, quantization, runtime activation steering, and GPU telemetry. Active contributor across the [NVIDIA HyperFlare](https://github.com/NVIDIA/hyperflare-inference) and [Local Inference Lab](https://github.com/local-inference-lab) open-source stack.
+I am an open-source GPU inference engineer and Ferrari 488 Challenge Evo driver. I work on NVIDIA HyperFlare and the Local Inference Lab open-source stack, from runtime and kernels through to the models and benchmarks that run on top of them.
 
----
+## Areas of Focus
 
-### Areas of Focus
+| Area | Work |
+| --- | --- |
+| **Inference Runtime & Kernels** | [NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference), [local-inference-lab/flashinfer](https://github.com/local-inference-lab/flashinfer), [local-inference-lab/hyperflare-blackwell-recipes](https://github.com/local-inference-lab/hyperflare-blackwell-recipes), [local-inference-lab/hyperflare-diffusion-recipes](https://github.com/local-inference-lab/hyperflare-diffusion-recipes) |
+| **WARMIND & Black Armory DUO Cores** | [jcartu/WARMIND](https://github.com/jcartu/WARMIND), [HF Showcase](https://huggingface.co/spaces/jcartu/WARMIND), [Model Hub](https://huggingface.co/jcartu) - 42 public models with per-request 0.0 to 1.0 DUO switching. WARMIND-1214 DUO v3.5 sits at 479/500 = 95.80% audited SWE-bench Verified parity, with a single-chip GB300 SM103 co-launch. Also NemoChonk LocalSpark & Flash-422B MXFP8, and Muse-Glimmer NVFP4. |
+| **Telemetry & Reproducible Benchmarks** | [jcartu/burndeck](https://github.com/jcartu/burndeck), [jcartu/burndeck-cloud](https://github.com/jcartu/burndeck-cloud), [jcartu/warmind-sec-harness](https://github.com/jcartu/warmind-sec-harness), [jcartu/lil-abstain-bench](https://github.com/jcartu/lil-abstain-bench) |
+| **Quantization & Systems Studies** | [jcartu/wsp-quant-toolkit](https://github.com/jcartu/wsp-quant-toolkit), [jcartu/hyperflare-slot0-study](https://github.com/jcartu/hyperflare-slot0-study), [jcartu/qwen-bench](https://github.com/jcartu/qwen-bench), [jcartu/closing-the-opus-gap](https://github.com/jcartu/closing-the-opus-gap) |
 
-| Area | What I Build & Research | Key Links |
-| :--- | :--- | :--- |
-| **Inference Runtime & Kernels** | Upstream runtime fixes, KV cache policies, recipe engineering, and low-precision GPU kernels across LLM and diffusion serving stacks. | [HyperFlare](https://github.com/NVIDIA/hyperflare-inference) · [FlashInfer](https://github.com/local-inference-lab/flashinfer) · [Recipes](https://github.com/local-inference-lab/hyperflare-recipes) · [Diffusion](https://github.com/local-inference-lab/hyperflare-diffusion-recipes) |
-| **WARMIND & DUO Steering** | Signed local LLM and native diffusion cores with per-request runtime steering (`0.0` stock to `1.0` steered on one resident model), paired refusal and abstention verification, and serving gateways. | [jcartu/WARMIND](https://github.com/jcartu/WARMIND) · [HF Showcase](https://huggingface.co/spaces/jcartu/WARMIND) · [Model Hub](https://huggingface.co/jcartu) |
-| **Telemetry & Evaluation** | Real-time multi-GPU and LLM serving instrumentation, evidence-first security harnesses, and epistemic abstention benchmarks. | [burndeck](https://github.com/jcartu/burndeck) · [burndeck-cloud](https://github.com/jcartu/burndeck-cloud) · [warmind-sec-harness](https://github.com/jcartu/warmind-sec-harness) · [lil-abstain-bench](https://github.com/jcartu/lil-abstain-bench) |
-| **Quantization & Systems Studies** | Weight-space analysis and diff transport, tiered MoE expert prefetching, and reproducible long-context serving qualifications. | [wsp-quant-toolkit](https://github.com/jcartu/wsp-quant-toolkit) · [hyperflare-slot0-study](https://github.com/jcartu/hyperflare-slot0-study) · [qwen-bench](https://github.com/jcartu/qwen-bench) · [closing-the-opus-gap](https://github.com/jcartu/closing-the-opus-gap) |
+## Upstream Pull Requests
 
-### Upstream Pull Requests
+**244 merged upstream PRs** across [Runtime](https://github.com/NVIDIA/hyperflare-inference/pulls?q=is%3Apr+author%3Ajcartu+is%3Amerged) (132 merged in NVIDIA/hyperflare-inference), [Blackwell Recipes](https://github.com/local-inference-lab/hyperflare-blackwell-recipes/pulls?q=is%3Apr+author%3Ajcartu+is%3Amerged) (59 merged in local-inference-lab/hyperflare-blackwell-recipes), and [Kernels](https://github.com/local-inference-lab/flashinfer/pulls?q=is%3Apr+author%3Ajcartu+is%3Amerged) (53 merged in local-inference-lab/flashinfer), plus 24 open [Diffusion Recipe PRs](https://github.com/local-inference-lab/hyperflare-diffusion-recipes/pulls?q=is%3Apr+author%3Ajcartu+is%3Aopen) (local-inference-lab/hyperflare-diffusion-recipes).
 
-[Runtime (HyperFlare)](https://github.com/NVIDIA/hyperflare-inference/pulls?q=is%3Apr+author%3Ajcartu) · [Kernels (FlashInfer)](https://github.com/local-inference-lab/flashinfer/pulls?q=is%3Apr+author%3Ajcartu) · [Model Recipes](https://github.com/local-inference-lab/hyperflare-recipes/pulls?q=is%3Apr+author%3Ajcartu) · [Diffusion Recipes](https://github.com/local-inference-lab/hyperflare-diffusion-recipes/pulls?q=is%3Apr+author%3Ajcartu)
+## Hugging Face Collections
 
-### Hugging Face Collections
+- [WARMIND Cores & Sidecars](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3) - 30 models
+- [Flare Native Diffusion](https://huggingface.co/collections/jcartu/flare-native-diffusion-stock-and-warmind-duo-6b1d2d458764a3cd46505b6d) - 6 cores
+- [Checkpoints for vLLM & Transformers](https://huggingface.co/collections/jcartu/warmind-checkpoints-for-vllm-and-transformers-6b1d2d46d5c4f52b0211d03c) - 7 checkpoints
 
-- [**WARMIND Cores & Sidecars**](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3) (compiled LLM cores, unified multi-TP DUO builds, and zero-overhead steering sidecars)
-- [**Flare Native Diffusion (Stock & DUO)**](https://huggingface.co/collections/jcartu/flare-native-diffusion-stock-and-warmind-duo-6b1d2d458764a3cd46505b6d) (paired stock and steered native diffusion cores)
-- [**Checkpoints for vLLM & Transformers**](https://huggingface.co/collections/jcartu/warmind-checkpoints-for-vllm-and-transformers-6b1d2d46d5c4f52b0211d03c) (standalone safetensors weights in BF16, NVFP4, and MXFP4-CSF)
+## Principles
 
-### Principles
+- **Measure, then claim.** Numbers come from runs, not from expectations.
+- **Make results reproducible.** Every benchmark ships with the config and commands needed to run it again.
+- **Keep failures visible.** Regressions and negative results stay in the record next to the wins.
 
-- **Measure, then claim.** Preserve raw telemetry and separate observations from interpretations.
-- **Make results reproducible.** Record exact runtimes, configs, hardware, and checksums.
-- **Keep failures visible.** Negative results and rejected candidates stay published alongside wins.
+<div align="center">
 
 <sub>The Ferrari part is real. I race the 488 Challenge Evo. The AI part is also real. I just like the juxtaposition.</sub>
+
+</div>
