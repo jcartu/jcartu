@@ -7,7 +7,7 @@
 
 </div>
 
-I am an amateur open-source GPU inference engineer, the founder of the Warmind Project and a retired Ferrari 488 Challenge Evo driver. I work on NVIDIA HyperFlare and the Local Inference Lab open-source stack, from runtime and kernels through to the models and benchmarks that run on top of them.
+I am an amateur open-source GPU inference engineer, the founder of the Warmind Project and a retired Ferrari 488 Challenge Evo driver. I work as a contributor on NVIDIA HyperFlare and the Local Inference Lab open-source stack, from runtime and kernels through to the models and benchmarks that run on top of them.
 
 ## Areas of Focus
 
